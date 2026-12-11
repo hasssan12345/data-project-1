@@ -53,3 +53,22 @@ def test_loading_and_complete_pipeline(tmp_path):
     assert result[0]["total_revenue"] == "45.0"
     assert result[1]["bike_type"] == "standard"
     assert result[1]["total_revenue"] == "40.0"
+
+
+def test_loading(tmp_path):
+    output = tmp_path / "summary.csv"
+
+    rows = [{
+        "bike_type": "standard",
+        "rentals": 1,
+        "total_hours": 2.0,
+        "total_revenue": 16.0
+    }]
+
+    load(rows, output)
+
+    with open(output, newline="", encoding="utf-8") as file:
+        result = list(csv.DictReader(file))
+
+    assert result[0]["bike_type"] == "standard"
+    assert result[0]["total_revenue"] == "16.0"
