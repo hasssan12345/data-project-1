@@ -18,6 +18,8 @@ I used a small CSV file with sample bike rental records located in `data/rentals
 
 The pipeline runs inside a Docker container. It reads the input CSV file and saves the results to an output folder on my computer.
 
+![ETL Architecture](assets/architecture.svg)
+
 ## Build
 
 ```bash
