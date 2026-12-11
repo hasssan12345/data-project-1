@@ -1,0 +1,8 @@
+rental_id,bike_type,hours,hourly_rate,rental_date
+R001,standard,2,8.00,2026-10-01
+R002,electric,3,15.00,2026-10-01
+R003,standard,1,8.00,2026-10-02
+R003,standard,1,8.00,2026-10-02
+R004,electric,,15.00,2026-10-02
+R005,standard,2,8.00,2026-10-03
+R006,electric,0,15.00,2026-10-03
